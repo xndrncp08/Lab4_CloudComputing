@@ -54,7 +54,7 @@ from azure.storage.blob import BlobServiceClient
 
 app = Flask(__name__)
 
-CONN_STR  = os.environ.get("AZURE_STORAGE_CONNECTION_STRING", "DefaultEndpointsProtocol=https;AccountName=lab4tmsa2;AccountKey=MVI7bYiHgMLXCMaTWzEnviBQRtcWsmssHegcayWxXJhT4SiCAF/IqJo+A67MtnOv4O7DJcq1E03S+AStcLfrBA==;EndpointSuffix=core.windows.net")
+CONN_STR  = os.environ.get("AZURE_STORAGE_CONNECTION_STRING", "")
 CONTAINER = os.environ.get("AZURE_STORAGE_CONTAINER_NAME", "tasks")
 BLOB_NAME = "tasks.json"
 
